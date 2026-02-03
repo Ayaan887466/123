@@ -1,0 +1,38 @@
+c<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Booking System</title>
+<link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<div class="booking-container">
+    <h2 id="welcome">Welcome!</h2>
+
+    <h3>Book an Appointment</h3>
+    <form id="bookingForm">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name">
+        <small id="nameError" class="error"></small>
+
+        <label for="date">Date:</label>
+        <input type="date" id="date">
+        <small id="dateError" class="error"></small>
+
+        <label for="time">Time:</label>
+        <input type="time" id="time">
+        <small id="timeError" class="error"></small>
+
+        <button type="submit">Book</button>
+    </form>
+
+    <h3>Your Appointments</h3>
+    <ul id="appointmentList"></ul>
+    <div id="totalAppointments">Total Appointments: 0</div>
+
+    <button id="logoutBtn">Logout</button>
+</div>
+
+<script src="App.js"></script>
+</body>
+</html>

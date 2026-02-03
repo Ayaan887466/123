@@ -1,0 +1,122 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+
+.login-container, .booking-container {
+    background: #ffffff;
+    max-width: 450px;
+    margin: 60px auto;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+
+h2, h3 {
+    text-align: center;
+    color: #4b0082;
+    margin-bottom: 20px;
+}
+
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+
+form input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102,126,234,0.5);
+}
+
+
+form button, #logoutBtn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background: #667eea;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover, #logoutBtn:hover {
+    background: #764ba2;
+}
+
+
+#logoutBtn {
+    background: #e74c3c;
+}
+
+#logoutBtn:hover {
+    background: #c0392b;
+}
+
+
+.error {
+    color: #e74c3c;
+    font-size: 13px;
+    margin-top: 3px;
+}
+
+.success {
+    color: #27ae60;
+    font-size: 13px;
+    margin-top: 3px;
+}
+
+
+#appointmentList li {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+    color: #555;
+    transition: 0.2s;
+}
+
+#appointmentList li:hover {
+    background-color: #f3f3f3;
+}
+
+
+#totalAppointments {
+    margin-top: 15px;
+    font-weight: 600;
+    color: #8208d9;
+}
+
+
+@media (max-width: 500px) {
+    .login-container, .booking-container {
+        margin: 30px 15px;
+        padding: 25px 20px;
+    }
+    h2, h3 {
+        font-size: 20px;
+    }
+}
